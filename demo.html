@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marlowe & Finch Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Marlowe and Finch home">
+      <span class="book-icon"></span>
+      <span><strong>Marlowe &amp; Finch</strong><em>A reading room for the curious</em></span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="active" href="#">Home</a><a href="#">Home 2</a><a href="#">About</a><a href="#">Book Collection</a><a href="#">Membership</a><a href="#">Dashboard</a><a href="#">Contact</a>
+    </nav>
+    <div class="header-actions"><button aria-label="Search">⌕</button><button aria-label="Theme">☼</button><a class="login" href="#">Member Login</a></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EST. 1994 • A READING ROOM FOR THE CURIOUS</p>
+        <h1>Discover Stories<br>That Stay With You</h1>
+        <span class="rule"></span>
+        <p class="intro">A neighborhood book shop and lending library where every shelf is chosen with care, every chair is meant for staying awhile, and every membership opens a door to more.</p>
+        <div class="cta-row"><a class="btn primary" href="#">Explore Books <span>›</span></a><a class="btn ghost" href="#">Become a Member</a></div>
+        <div class="scroll-note">SCROLL<span>↓</span></div>
+      </div>
+      <div class="book-stage" aria-hidden="true">
+        <div class="book">
+          <div class="cover left"></div><div class="pages">
+            <article><small>01</small><b>Marlowe<br>&amp; Finch</b><i>⌘</i></article><article><small>02</small><b>Curated<br>Collections</b><i>⌘</i></article><article><small>03</small><b>Reading<br>Rooms</b></article><article><small>04</small><b>Members<br>Library</b></article><article><small>05</small><b>Discover<br>Stories</b></article>
+          </div><div class="cover right"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-grid" aria-label="Library features">
+      <article class="card green"><span class="icon">▥</span><h2>Curated<br>Collections</h2><p>Handpicked books across literature, history, art, and contemporary thought.</p><a>Browse Collection ›</a><div class="chair green-chair"><span></span></div></article>
+      <article class="card peach"><span class="icon">▤</span><h2>Reading<br>Rooms</h2><p>Quiet, comfortable spaces designed for deep reading and reflection.</p><a>Explore Rooms ›</a><div class="chair orange-chair"><span></span></div></article>
+      <article class="card blue"><span class="icon">♙</span><h2>Membership</h2><p>Enjoy exclusive benefits, events, and access to members-only areas.</p><a>Learn More ›</a><div class="member-card">M&amp;F<br><small>MEMBER</small></div></article>
+      <article class="card lilac"><span class="icon">▣</span><h2>Events &amp;<br>Gatherings</h2><p>Author talks, book clubs, and curated experiences for our community.</p><a>View Calendar ›</a><div class="vase"></div></article>
+      <article class="card gold"><span class="icon">▧</span><h2>Gifts &amp;<br>Merch</h2><p>Beautiful books, stationery, and curated gifts for every reader.</p><a>Shop Now ›</a><div class="bag">M&amp;F</div></article>
+    </section>
+
+    <section class="lower">
+      <div class="arrivals panel"><div class="panel-copy"><h2>New Arrivals</h2><p>Explore the latest additions to our collection.</p><a>Browse All Books ›</a><button class="round prev">‹</button></div><div class="books" id="books"></div><button class="round next">›</button></div>
+      <aside class="newsletter panel"><p class="eyebrow">JOIN OUR READING COMMUNITY</p><h2>Stay Inspired</h2><p>Subscribe for book recommendations, events, and stories delivered to your inbox.</p><form><input type="email" placeholder="Enter your email" aria-label="Email address"><button>Subscribe</button></form><div class="lounge"></div></aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="book-icon"></span><strong>Marlowe &amp; Finch</strong><p>A reading room for the curious.</p><div class="social">f ◎ ♥ ✉</div></div>
+    <div><h3>Shop</h3><a>Book Collection</a><a>New Arrivals</a><a>Bestsellers</a><a>Gift Cards</a></div>
+    <div><h3>Library</h3><a>Reading Rooms</a><a>Lending Library</a><a>Rare Finds</a><a>Care Guides</a></div>
+    <div><h3>Company</h3><a>About Us</a><a>Our Story</a><a>Careers</a><a>Press</a></div>
+    <div><h3>Help</h3><a>FAQs</a><a>Contact Us</a><a>Shipping</a><a>Returns</a></div>
+    <div class="impact"><span>⌘</span><p>A portion of every purchase supports literacy and local reading initiatives.</p><a>Learn More ›</a></div>
+  </footer>
+  <script src="demo.js"></script>
+</body>
+</html>
